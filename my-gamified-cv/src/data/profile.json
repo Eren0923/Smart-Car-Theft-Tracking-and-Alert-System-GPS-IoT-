@@ -1,0 +1,11 @@
+{
+  "name": "المايسترو",
+  "headline": "مهندس برمجيات | React & Node.js",
+  "location": "الرياض، المملكة العربية السعودية",
+  "contact": {
+    "email": "maestro@example.com",
+    "linkedin": "linkedin.com/in/maestro",
+    "github": "github.com/maestro"
+  },
+  "avatar": "assets/images/avatar.png"
+}

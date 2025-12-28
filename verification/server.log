@@ -1,0 +1,19 @@
+
+> my-gamified-cv@0.0.0 dev
+> vite --port 5174
+
+
+  VITE v7.3.0  ready in 231 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+8:55:08 PM [vite] (client) hmr update /src/components/TileGrid.jsx
+8:55:21 PM [vite] (client) hmr update /src/App.jsx
+8:55:41 PM [vite] (client) hmr update /src/App.jsx
+8:56:43 PM [vite] (client) hmr update /src/components/LevelEngine.jsx
+8:56:48 PM [vite] (client) hmr update /src/components/TileGrid.jsx
+8:57:13 PM [vite] (client) ✨ new dependencies optimized: framer-motion
+8:57:13 PM [vite] (client) ✨ optimized dependencies changed. reloading
+8:59:31 PM [vite] (client) hmr update /src/components/LevelEngine.jsx
+9:00:12 PM [vite] (client) ✨ new dependencies optimized: html2canvas, jspdf
+9:00:12 PM [vite] (client) ✨ optimized dependencies changed. reloading
