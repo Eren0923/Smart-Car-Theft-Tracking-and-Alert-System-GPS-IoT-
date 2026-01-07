@@ -1,0 +1,30 @@
+{
+  "name": "Jules Agent",
+  "headline": "Full Stack Developer | AI Enthusiast",
+  "location": "Internet",
+  "contact": {
+    "email": "jules@example.com",
+    "linkedin": "linkedin.com/in/jules",
+    "github": "github.com/jules"
+  },
+  "avatars": [
+    "/assets/images/avatar1.png",
+    "/assets/images/avatar2.png",
+    "/assets/images/avatar3.png"
+  ],
+  "about": "مطور برمجيات شغوف ببناء تطبيقات ويب تفاعلية...",
+  "skills": [
+    { "id": "s1", "name": "React", "max": 5 },
+    { "id": "s2", "name": "Node.js", "max": 5 },
+    { "id": "s3", "name": "Python", "max": 4 },
+    { "id": "s4", "name": "UI/UX", "max": 3 }
+  ],
+  "experience": [
+    { "id": "exp1", "title": "Senior Dev", "company": "Tech Corp", "years": "2020-Present" },
+    { "id": "exp2", "title": "Junior Dev", "company": "Startup Inc", "years": "2018-2020" }
+  ],
+  "education": [
+    { "id": "edu1", "degree": "B.Sc Computer Science", "school": "University of Tech", "year": "2018" },
+    { "id": "edu2", "degree": "High School", "school": "City High", "year": "2014" }
+  ]
+}
